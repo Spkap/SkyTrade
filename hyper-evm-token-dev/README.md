@@ -56,6 +56,11 @@ A complete development environment for creating, deploying, and trading ERC-20 t
 curl -L https://foundry.paradigm.xyz | bash
 foundryup
 
+# Install Foundry dependencies (Solidity libraries)
+forge install foundry-rs/forge-std --no-commit
+forge install OpenZeppelin/openzeppelin-contracts --no-commit
+forge install hyperliquid-dex/hyper-evm-lib --no-commit
+
 # Install Node dependencies (root level)
 npm install
 
