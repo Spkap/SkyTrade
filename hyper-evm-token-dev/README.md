@@ -15,7 +15,7 @@ A complete development environment for creating, deploying, and trading ERC-20 t
 
 ---
 
-## 🚀 Features
+## Features
 
 - **ERC-20 Token Contract**: Standard ERC-20 implementation with initial supply
 - **Foundry Integration**: Fast compilation, testing, and deployment with Foundry
@@ -27,7 +27,13 @@ A complete development environment for creating, deploying, and trading ERC-20 t
 
 ---
 
-## 🏗️ Architecture
+##  Demo
+
+Watch the demo video: [Demo Video](https://drive.google.com/file/d/1hA2hWqKPuF2Zi1fZmsXH_yeV2yCb9TMS/view)
+
+---
+
+## Architecture
 
 - **Smart Contracts**: Solidity + Foundry (ERC-20 token)
 - **Deployment**: Foundry scripts for EVM deployment
@@ -38,7 +44,7 @@ A complete development environment for creating, deploying, and trading ERC-20 t
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 - [Foundry](https://book.getfoundry.sh/getting-started/installation) (for Solidity development)
 - Node.js 18+ and npm
@@ -89,14 +95,14 @@ Edit `.env` with your testnet private key:
 
 ```
 PRIVATE_KEY=your_testnet_private_key_here
-HL_RPC=https://api.hyperliquid-testnet.xyz/evm
+HL_RPC=https://rpc.hyperliquid-testnet.xyz/evm
 ```
 
 **Security Warning**: Never commit `.env` or use mainnet keys in development.
 
 ---
 
-## 🚦 Running the Project
+## Running the Project
 
 ### Deploy the Token
 
